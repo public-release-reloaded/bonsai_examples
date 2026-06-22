@@ -42,10 +42,10 @@ let state_transition_test input ~trigger graph =
       (let%arr set_state in
        fun _ -> set_state 0)
     graph;
-  let on_display effect graph =
+  let on_display effect_ graph =
     match trigger with
-    | `Before_display -> Bonsai.Edge.lifecycle ~before_display:effect graph
-    | `After_display -> Bonsai.Edge.lifecycle ~after_display:effect graph
+    | `Before_display -> Bonsai.Edge.lifecycle ~before_display:effect_ graph
+    | `After_display -> Bonsai.Edge.lifecycle ~after_display:effect_ graph
   in
   let attrs =
     match%sub state with

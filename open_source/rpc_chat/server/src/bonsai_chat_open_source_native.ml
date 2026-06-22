@@ -5,9 +5,9 @@ let initialize_connection _initiated_from _addr _inet connection =
   { User_state.user = "sample-username"; connection }
 ;;
 
-let respond_string ~content_type ?flush ?headers ?status s =
+let respond_string ~content_type ?headers ?status s =
   let headers = Cohttp.Header.add_opt headers "Content-Type" content_type in
-  Cohttp_async.Server.respond_string ?flush ~headers ?status s
+  Cohttp_async.Server.respond_string ~headers ?status s
 ;;
 
 let not_found_html =

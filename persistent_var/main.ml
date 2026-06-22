@@ -19,7 +19,7 @@ let session_storage_var =
 ;;
 
 let display_text_var ~doc storage_var _graph =
-  let set_effect = Bonsai_web.Persistent_var.effect storage_var in
+  let set_effect = Bonsai_web.Persistent_var.effect_ storage_var in
   let%arr value = Bonsai_web.Persistent_var.value storage_var in
   Vdom.Node.div
     [ Vdom.Node.text doc

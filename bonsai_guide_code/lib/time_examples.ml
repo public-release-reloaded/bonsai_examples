@@ -50,7 +50,7 @@ let measure_time graph =
           let diff = Time_ns.diff end_ start |> Time_ns.Span.to_string_hum in
           Effect.alert [%string "that took: %{diff}"])
       ]
-    [ Vdom.Node.text "Click to measure a long effect." ]
+    [ Vdom.Node.text "Click to measure a long effect_." ]
 ;;
 
 (* $MDX part-end *)

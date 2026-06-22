@@ -186,7 +186,7 @@ module Widget_using_diff_patch = struct
     let num_patches = state.num_patches + 1 in
     (* You might need to use [Effect.Expert.handle_non_dom_event_exn] from within hooks
        and widgets to interop with Bonsai. Do not do so anywhere else! Also, this example
-       dispatches an effect on every patch, which is a bad idea. *)
+       dispatches an effect_ on every patch, which is a bad idea. *)
     Effect.Expert.handle_non_dom_event_exn (input.set_num_patches num_patches);
     match phys_equal input.vdom prev_input.vdom with
     | true -> { State.num_patches }, element

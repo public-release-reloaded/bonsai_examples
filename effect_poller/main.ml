@@ -32,7 +32,7 @@ let component graph =
         ~equal_result:[%equal: String.t]
         (Starting.initial "")
         text
-        ~effect:(Bonsai.return fake_slow_capitalize_string_rpc)
+        ~effect_:(Bonsai.return fake_slow_capitalize_string_rpc)
         graph)
   in
   let%arr view and capitalized in

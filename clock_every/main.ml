@@ -435,7 +435,7 @@ let all_clocks ~trigger_on_activate ~wait_time ~delta_time graph =
          span." )
     ; ( `Every_multiple_of_period_non_blocking
       , "`Every_multiple_of_period_non_blocking"
-      , "Does not wait for previous effect to finish. Effects can overlap." )
+      , "Does not wait for previous effect_ to finish. Effects can overlap." )
     ]
     ~f:(fun (when_to_start_next_effect, title, description) ->
       clock

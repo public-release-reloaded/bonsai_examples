@@ -88,7 +88,7 @@ let component graph =
     Bonsai_extra.Mirror.mirror
       ~sexp_of_model:[%sexp_of: Parameters.t]
       ~equal:[%equal: Parameters.t]
-      ~store_set:(Bonsai.return (Persistent_var.effect form_store))
+      ~store_set:(Bonsai.return (Persistent_var.effect_ form_store))
       ~store_value:(Persistent_var.value form_store)
       ~interactive_value:
         (let%map form in
