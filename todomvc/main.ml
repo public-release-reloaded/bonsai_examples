@@ -122,7 +122,7 @@ let apply_action context (model : Model.t) (action : Action.t) =
       then set_subset_completed_to true
       else set_subset_completed_to false
   in
-  let set_persisted_model = Bonsai_web.Persistent_var.effect persisted_model in
+  let set_persisted_model = Bonsai_web.Persistent_var.effect_ persisted_model in
   Bonsai.Apply_action_context.schedule_event context (set_persisted_model new_model);
   new_model
 ;;

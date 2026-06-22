@@ -100,7 +100,7 @@ module Apply_action_context : sig
       things that are only legal inside of [apply_action]:
       1. Access the application time source directly. This is most likely useful to read
          the current time or sleep for some time span
-      2. "inject" a value corresponding to the state-machine's action type into an effect
+      2. "inject" a value corresponding to the state-machine's action type into an effect_
          that can be scheduled.
       3. Directly schedule effects. *)
 

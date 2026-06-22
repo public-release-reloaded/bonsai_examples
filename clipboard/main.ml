@@ -33,7 +33,7 @@ let component graph =
               (Effect.ignore_m
                  (Js_clipboard.Asynchronous.copy_text
                     (Js.string (Form.value_or_default form ~default:""))))
-              ~on_exn:(fun exn -> Exn.reraise exn "Unhandled exception raised in effect");
+              ~on_exn:(fun exn -> Exn.reraise exn "Unhandled exception raised in effect_");
             Effect.Ignore)
         ]
       [ Vdom.Node.text "copy to clipboard (legacy behaviour)" ]

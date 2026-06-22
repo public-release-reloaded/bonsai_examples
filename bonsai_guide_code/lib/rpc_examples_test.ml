@@ -35,7 +35,7 @@ open Async_kernel
 open Bonsai_web_test_async
 (* $MDX part-end *)
 
-let%expect_test "Allowing the async effect of the previous test to run." =
+let%expect_test "Allowing the async effect_ of the previous test to run." =
   let handle = Handle.create (Result_spec.vdom Fn.id) double_number_app in
   let%bind () = Handle.flush_async_and_bonsai handle in
   [%expect {| (Failure "BUG: no bonsai-rpc handler installed") |}];
