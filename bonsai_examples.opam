@@ -12,25 +12,25 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async"
-  "async_extra"
-  "async_js"
-  "async_kernel"
-  "async_rpc_kernel"
-  "async_rpc_websocket"
-  "base"
-  "bonsai"
-  "bonsai_web"
-  "core"
-  "core_kernel"
-  "ocaml-embed-file"
-  "ppx_jane"
-  "virtual_dom"
+  "async" {>= "v0.18~" & < "v0.19~"}
+  "async_extra" {>= "v0.18~" & < "v0.19~"}
+  "async_js" {>= "v0.18~" & < "v0.19~"}
+  "async_kernel" {>= "v0.18~" & < "v0.19~"}
+  "async_rpc_kernel" {>= "v0.18~" & < "v0.19~"}
+  "async_rpc_websocket" {>= "v0.18~" & < "v0.19~"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "bonsai" {>= "v0.18~" & < "v0.19~"}
+  "bonsai_web" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_kernel" {>= "v0.18~" & < "v0.19~"}
+  "ocaml-embed-file" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "virtual_dom" {>= "v0.18~" & < "v0.19~"}
   "cohttp" {>= "6.2.1"}
-  "cohttp-async"        {>= "2.5.7" & < "3.0.0" | >= "5.1.1" & < "6.0.0"}
-  "dune"                {>= "3.17.0"}
+  "cohttp-async" {>= "2.5.7" & < "3.0.0" | >= "5.1.1" & < "6.0.0"}
+  "dune" {>= "3.17.0"}
   "js_of_ocaml" {>= "6.3.0"}
-  "js_of_ocaml-ppx"     {>= "6.0.0"}
+  "js_of_ocaml-ppx" {>= "6.0.0"}
   "uri" {>= "4.4.0"}
 ]
 available: arch != "x86_32"
